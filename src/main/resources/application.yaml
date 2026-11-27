@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: medical-web-app
+  datasource:
+    url: jdbc:mysql://localhost:3309/medicaldb
+    username: root
+    password: root
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+  sql:
+    init:
+      mode: always
+server:
+  port: 9090
